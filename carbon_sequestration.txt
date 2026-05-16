@@ -1,0 +1,15 @@
+| # | Formula | Application |
+| --- | --- | --- |
+| 1 | **AGB = 0.25 × D² × H** | Above-Ground Biomass (AGB) using tree diameter (D) and height (H). |
+| 2 | **BGB = 0.20 × AGB** | Below-Ground Biomass estimated as 20% of AGB. |
+| 3 | **Carbon = Biomass × 0.5** | Approx. 50% of dry biomass is carbon. |
+| 4 | **CO₂ = Carbon × (44/12)** | Converts stored carbon to CO₂ equivalent (molecular weight ratio). |
+| 5 | **Annual CO₂ = Dry weight gain × 0.5 × 3.67** | Annual sequestration rate per tree. |
+| 6 | **Forest CO₂ = Per-tree CO₂ × Tree density per hectare** | Estimates sequestration at forest scale. |
+| 7 | **SOC = Bulk density × Depth × %C** | Soil Organic Carbon (SOC) storage in soils. |
+| 8 | **NEP = NPP – Rh** | Net Ecosystem Production = Net Primary Productivity minus heterotrophic respiration. |
+| 9 | **Carbon stock = Biomass × Expansion factor × Carbon fraction** | Used in forestry inventories with expansion factors for branches/leaves. |
+| 10 | **ΔC = (C₂ – C₁)/Δt** | Change in carbon stock over time (per year), useful for monitoring projects. |
+
+
+
